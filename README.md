@@ -1,7 +1,7 @@
 # Hi, I'm Amsith Bershio
 
 ## About Me
-- Learning GitHub
+- Learning Web Development
 - Interested in UI/UX Development and Web Development
 - Want to improve frontend skills
 
